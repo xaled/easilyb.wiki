@@ -1,4 +1,4 @@
-# IP address and IP pool classes easilyb.net.ip
+# easilyb.net.ip: IP address and IP pool classes 
 ## Constructors
 ```python3
 ip1 = IP('192.168.0.1')       # ipv4 String
