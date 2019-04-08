@@ -1,6 +1,6 @@
 # IP address and IP pool classes easilyb.net.ip
 ## Constructors
-```
+```python3
 ip1 = IP('192.168.0.1')       # ipv4 String
 ip2 = IP('2001:db8::')        # ipv6 String
 ip3 = IP(3232235521)          # decimal
@@ -10,8 +10,8 @@ pool3 = Pool(ip1, '192.168.0.255')  # lower and upper addresses
 ```
 
 
-## Properties:
-```
+## Properties
+```python3
 print(ip1.version)     # IP version 4 or 6
 print(ip1.compressed)  # Compressed representation of the IP address
 print(ip2.exploded)    # Exploded representation of the IP address
@@ -25,7 +25,7 @@ print(pool1.upper)     # Pool upper ip address
 
 
 ## Operations
-```
+```python3
 print(ip1 <= ip3)      # Comparison
 print(ip1 < ip3)       # Comparison
 print(ip1 > ip3)       # Comparison
